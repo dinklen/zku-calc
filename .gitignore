@@ -1,0 +1,8 @@
+build/
+*.exe
+*.obj
+*.o
+
+config.json
+
+CMakeLists.txt
