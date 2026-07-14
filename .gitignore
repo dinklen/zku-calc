@@ -4,5 +4,3 @@ build/
 *.o
 
 config.json
-
-CMakeLists.txt
